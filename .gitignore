@@ -1,0 +1,7 @@
+tts_routes.json
+*.lnk
+*.tmp
+*.log
+codex-tts-queue/
+codex-tts-state/
+codex-tts-monitor-state/
